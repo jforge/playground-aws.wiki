@@ -5,4 +5,7 @@
   * [Single-Page Apps on AWS, Part 1: Hosting a Website on S3](https://medium.com/@P_Lessing/single-page-apps-on-aws-part-1-hosting-a-website-on-s3-3c9871f126)
 * IoT
   * [Serverless PubSub using AWS IoT message broker](https://github.com/kmamykin/aws-mqtt)
-
+  * [How to bridge Mosquitto MQTT Broker to AWS IoT](https://aws.amazon.com/de/blogs/iot/how-to-bridge-mosquitto-mqtt-broker-to-aws-iot/)
+  * [Design Best Practices With AWS IoT](https://dzone.com/articles/design-practices-aws-iot-solutions-volansys)
+* ML
+  * [Machine Learning on AWS: How to create and deploy an ML backed service with AWS SageMaker](https://medium.com/faun/machine-learning-on-aws-how-to-create-and-deploy-an-ml-backed-service-with-aws-sagemaker-a9d73158b73a)
