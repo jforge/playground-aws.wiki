@@ -10,3 +10,5 @@
   * [AWS IoT MQTT client](https://github.com/kmamykin/aws-mqtt)
 * ML
   * [Machine Learning on AWS: How to create and deploy an ML backed service with AWS SageMaker](https://medium.com/faun/machine-learning-on-aws-how-to-create-and-deploy-an-ml-backed-service-with-aws-sagemaker-a9d73158b73a)
+* Cloudformation
+  * [Creating Lambda@Edge and Route 53 Resources with CloudFormation](https://forestry.io/blog/adding-dns-and-edge-functions-to-our-cloudformation-stack/#try-it-out)
