@@ -1,5 +1,7 @@
 # AWS sample projects and solutions
 
+* Serverless in general
+  * [Go Serverless! Let’s create a File Sharing application based on AWS services](https://medium.com/proud2becloud/go-serverless-lets-create-a-file-sharing-application-based-on-aws-services-f2827bacc7b0)
 * S3
   * [Automate static website deployment from Github to S3 using AWS Codepipeline](https://medium.com/@sithum/automate-static-website-deployment-from-github-to-s3-using-aws-codepipeline-16acca25ebc1)
   * [Single-Page Apps on AWS, Part 1: Hosting a Website on S3](https://medium.com/@P_Lessing/single-page-apps-on-aws-part-1-hosting-a-website-on-s3-3c9871f126)
@@ -12,3 +14,5 @@
   * [Machine Learning on AWS: How to create and deploy an ML backed service with AWS SageMaker](https://medium.com/faun/machine-learning-on-aws-how-to-create-and-deploy-an-ml-backed-service-with-aws-sagemaker-a9d73158b73a)
 * Cloudformation
   * [Creating Lambda@Edge and Route 53 Resources with CloudFormation](https://forestry.io/blog/adding-dns-and-edge-functions-to-our-cloudformation-stack/#try-it-out)
+* Alexa
+  * [Data Persistence and CRUD Operations using DynamoDB in the new Alexa SDK](https://read.acloud.guru/alexa-node-sdk-session-persistence-and-dynamo-crud-operations-part-i-4c7287aa2365)
