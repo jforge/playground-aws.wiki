@@ -16,5 +16,6 @@
   * [Machine Learning on AWS: How to create and deploy an ML backed service with AWS SageMaker](https://medium.com/faun/machine-learning-on-aws-how-to-create-and-deploy-an-ml-backed-service-with-aws-sagemaker-a9d73158b73a)
 * Cloudformation
   * [Creating Lambda@Edge and Route 53 Resources with CloudFormation](https://forestry.io/blog/adding-dns-and-edge-functions-to-our-cloudformation-stack/#try-it-out)
-* Alexa
+* Amazon Voice Services
   * [Data Persistence and CRUD Operations using DynamoDB in the new Alexa SDK](https://read.acloud.guru/alexa-node-sdk-session-persistence-and-dynamo-crud-operations-part-i-4c7287aa2365)
+  * [Build Your Own Text-to-Speech Applications with Amazon Polly](https://aws.amazon.com/de/blogs/machine-learning/build-your-own-text-to-speech-applications-with-amazon-polly/)
