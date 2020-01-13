@@ -8,6 +8,7 @@
 * IoT
   * [Serverless PubSub using AWS IoT message broker](https://github.com/kmamykin/aws-mqtt)
   * [How to bridge Mosquitto MQTT Broker to AWS IoT](https://aws.amazon.com/de/blogs/iot/how-to-bridge-mosquitto-mqtt-broker-to-aws-iot/)
+  * [Introduction to AWS IoT: Getting your sensor data into AWS](https://blog.codecentric.de/en/2018/03/aws-iot-getting-sensordata/)
   * [Design Best Practices With AWS IoT](https://dzone.com/articles/design-practices-aws-iot-solutions-volansys)
   * [AWS IoT MQTT client](https://github.com/kmamykin/aws-mqtt)
   * [AWS IoT mit Cognito absichern](https://blog.codecentric.de/2019/10/aws-iot-mit-cognito-absichern/)
