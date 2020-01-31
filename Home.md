@@ -21,3 +21,4 @@
 * Amazon Voice Services
   * [Data Persistence and CRUD Operations using DynamoDB in the new Alexa SDK](https://read.acloud.guru/alexa-node-sdk-session-persistence-and-dynamo-crud-operations-part-i-4c7287aa2365)
   * [Build Your Own Text-to-Speech Applications with Amazon Polly](https://aws.amazon.com/de/blogs/machine-learning/build-your-own-text-to-speech-applications-with-amazon-polly/)
+  * [Text to Speech Serverless API using AWS Polly](https://www.scaledrone.com/blog/text-to-speech-serverless-api-using-aws-polly/)
