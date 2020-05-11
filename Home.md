@@ -16,6 +16,7 @@
   * [Nordic AWS IoT Demo](https://github.com/Klika-Tech/nordic-aws-iot-demo)
   * [AWS Tutorial: How to use AWS IoT to send text message notifications](https://www.thorntech.com/2016/09/aws-iot-to-send-text-message-notifications/)
   * https://medium.com/serverlessguru/serverless-real-time-reactjs-app-aws-iot-mqtt-17d023954045
+  * https://master.d14v78svtvovbo.amplifyapp.com/
 * ML
   * [Machine Learning on AWS: How to create and deploy an ML backed service with AWS SageMaker](https://medium.com/faun/machine-learning-on-aws-how-to-create-and-deploy-an-ml-backed-service-with-aws-sagemaker-a9d73158b73a)
   * [AI, ML, Deep Learning Definitions](https://explore.mathworks.com/machine-learning-vs-deep-learning/chapter-1-129M-100NU.html)
